@@ -14,7 +14,6 @@ A modern 3D Dice Game built using React with premium glass UI, animated gradient
 - 🔘 3D animated buttons
 - 🔁 Restart game functionality
 
----
 
 ## 🛠️ Technologies Used
 
@@ -24,13 +23,11 @@ A modern 3D Dice Game built using React with premium glass UI, animated gradient
 - Glassmorphism Design
 - Responsive Media Queries
 
----
 
-## 📸 Preview
+## 📸 Demo Link
 
-![App Preview](preview.png)
+https://dice-game-reacte.vercel.app/
 
----
 
 ## ⚙️ Installation & Setup
 
@@ -38,7 +35,7 @@ A modern 3D Dice Game built using React with premium glass UI, animated gradient
 
 ## bash
 
-
+https://github.com/manjulashanmugam/Dice_game-reacte.git
 
 ## 🎯 How to Play
 
@@ -53,4 +50,4 @@ Click Restart Game to reset both scores.
 
 ## 👨‍💻 Author
 
-Developed by Your Name
+Developed by Manjula S
